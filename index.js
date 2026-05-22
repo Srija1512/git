@@ -1,0 +1,1 @@
+console.log("Welcome to sri pratice area");
